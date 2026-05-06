@@ -1,4 +1,4 @@
-## TEAM INFORMATION
+## Team Formation
 
 | S. NO. | NAME               | SRN           | EMAIL                          | ROLL NO. |
 |--------|--------------------|---------------|--------------------------------|----------|
@@ -9,7 +9,7 @@
 | 5      | Sayed Gouse        | 01fe25bme006  | 01fe25bme006@kletech.ac.in     | 1006     |
 
 
-## STUDENT INFORMATION
+##Student Formation
 
 | Particular | Info |
 |------------|------|
