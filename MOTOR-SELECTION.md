@@ -59,4 +59,7 @@ Safety Margin=
 
 =1.83
 
+
 <img width="745" height="540" alt="image" src="https://github.com/user-attachments/assets/f2c7bb5f-bff5-4eb1-9bd9-14dd7921b514" />
+
+12 V, 1 A Adapter → For 30 RPM DC geared motor
